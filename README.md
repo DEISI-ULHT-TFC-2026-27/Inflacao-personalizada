@@ -20,24 +20,9 @@ Serão utilizados dados estatísticos oficiais, nomeadamente os disponibilizados
 
 ## Estado atual do projeto
 
-O projeto encontra-se na fase inicial de preparação e planeamento. O repositório GitHub já foi criado e integrado na organização DEISI-ULHT-TFC-2026-27.
+O projeto encontra-se na fase inicial de preparação e planeamento. O repositório GitHub já foi criado e integrado na organização DEISI-ULHT-TFC-2026-27 através de um fork.
 
 A implementação da aplicação ainda não foi iniciada.
-
-## Registo de Progresso
-
-### 13/12/2026 — Preparação inicial
-
-- Criação do repositório GitHub.
-- Integração do projeto na organização DEISI-ULHT-TFC-2026-27 através de um fork.
-- Preparação da estrutura inicial da documentação.
-- Definição das funcionalidades principais e dos objetivos do projeto.
-
-## Registo de Atividades
-
-O registo detalhado das atividades realizadas no âmbito do Trabalho Final de Curso encontra-se disponível no seguinte endereço:
-
-[Registo de Atividades — Notion](INSERIR_LINK_DO_NOTION)
 
 ## Registo de Progresso
 
@@ -56,3 +41,9 @@ O registo detalhado das atividades realizadas no âmbito do Trabalho Final de Cu
 - Definir a metodologia de cálculo da inflação personalizada.
 - Planear a arquitetura da aplicação.
 - Iniciar o desenvolvimento da aplicação.
+
+## Registo de Atividades
+
+O registo detalhado das atividades realizadas no âmbito do Trabalho Final de Curso encontra-se disponível no seguinte endereço:
+
+[Registo de Atividades — Notion](INSERIR_LINK_DO_NOTION)
