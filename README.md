@@ -38,3 +38,21 @@ A implementação da aplicação ainda não foi iniciada.
 O registo detalhado das atividades realizadas no âmbito do Trabalho Final de Curso encontra-se disponível no seguinte endereço:
 
 [Registo de Atividades — Notion](INSERIR_LINK_DO_NOTION)
+
+## Registo de Progresso
+
+### 13/12/2026 — Preparação inicial do projeto
+
+- Criação do repositório GitHub.
+- Criação do fork na organização DEISI-ULHT-TFC-2026-27.
+- Definição do objetivo principal do projeto.
+- Identificação das funcionalidades previstas.
+- Identificação das fontes de dados oficiais (Eurostat e INE).
+- Preparação da estrutura inicial da documentação.
+
+### Próximos passos
+
+- Analisar os dados disponíveis no Eurostat e no INE.
+- Definir a metodologia de cálculo da inflação personalizada.
+- Planear a arquitetura da aplicação.
+- Iniciar o desenvolvimento da aplicação.
