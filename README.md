@@ -46,4 +46,4 @@ A implementação da aplicação ainda não foi iniciada.
 
 O registo detalhado das atividades realizadas no âmbito do Trabalho Final de Curso encontra-se disponível no seguinte endereço:
 
-[Registo de Atividades — Notion](INSERIR_LINK_DO_NOTION)
+[Registo de Atividades — Notion](https://app.notion.com/p/Infla-o-personalizada-435e8717a5df8030bf6ff6453bfd0b87?source=copy_link)
